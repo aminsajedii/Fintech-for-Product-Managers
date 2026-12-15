@@ -170,7 +170,7 @@ def slugify(text):
 
 
 def load_config():
-    cfg = {"url": "", "name": "Fintech for PMs", "author": "", "linkedin": "", "locale": "en_GB"}
+    cfg = {"url": "", "name": "Fintech for PMs", "author": "", "linkedin": "", "locale": "en_GB", "google_site_verification": ""}
     if CONFIG.exists():
         cfg.update(json.loads(CONFIG.read_text(encoding="utf-8")))
     cfg["url"] = (os.environ.get("SITE_URL") or cfg["url"]).rstrip("/")
@@ -294,6 +294,8 @@ def head(cfg, *, root, title, desc, path, kind, ld, published=None, section=None
             f'<link rel="icon" type="image/svg+xml" href="{root}assets/favicon.svg">']
     if page_url:
         meta.append(f'<link rel="canonical" href="{page_url}">')
+    if cfg["google_site_verification"]:
+        meta.append(f'<meta name="google-site-verification" content="{E(cfg["google_site_verification"])}">')
     og = [("og:type", kind), ("og:site_name", cfg["name"]), ("og:locale", cfg["locale"]),
           ("og:title", title), ("og:description", desc)]
     if page_url:
