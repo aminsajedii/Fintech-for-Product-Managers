@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://aminsajedii.github.io/Fintech-for-Product-Managers/sitemap.xml

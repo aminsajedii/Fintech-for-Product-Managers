@@ -1,0 +1,30 @@
+<!DOCTYPE html>
+<html lang="en-GB" data-theme="light">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+__HEAD__
+<script>try{if(localStorage.getItem("fintech-pm-theme")==="dark")document.documentElement.dataset.theme="dark"}catch(e){}</script>
+<link rel="stylesheet" href="__ROOT__assets/style.css?v=__CSSV__">
+</head>
+<body>
+<a class="skip" href="#main">Skip to content</a>
+<header class="topbar">
+  <a class="brand" href="__HOME__">Fintech for PMs</a>
+  <nav id="tabs" aria-label="Sections">__TABS__</nav>
+  <button id="theme" type="button"></button>
+</header>
+<div class="progress"><i id="fill"></i></div>
+<div class="shell">
+  <aside>
+    <div id="stats"></div>
+    <nav id="nav" aria-label="Lessons">__RAIL__</nav>
+  </aside>
+  <main id="main">__MAIN__</main>
+</div>
+__FOOTER__
+<script>window.BOOT=__BOOT__</script>
+<script src="__ROOT__assets/data.js?v=__DATAV__"></script>
+<script src="__ROOT__assets/app.js?v=__JSV__"></script>
+</body>
+</html>
