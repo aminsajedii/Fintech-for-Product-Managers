@@ -57,3 +57,23 @@
 2. A share of each payment held back for a set time | Covers refunds and chargebacks that arrive weeks later | Protects the acquirer if the merchant fails or has high disputes
 3. Shorten payout timing, which costs working capital or partner margin | Reduce the reserve for low-risk merchants, which adds risk | Offer instant payouts for a fee, which adds revenue but may reduce uptake | Choose by merchant risk and funding cost
 4. Compare total cash received over a month, not just the headline fee | Model volume, MDR gap, value of earlier cash, reserve and disputes | Weigh fraud tools and uptime | The best choice depends on the merchant segment
+
+## Day 4
+
+### Glossary
+
+- **Card-present:** A payment where the card is physically there, proven by chip or tap.
+- **Card-not-present (CNP):** A payment, usually online, where the merchant only gets the card details.
+- **3D Secure (3DS):** An extra check by the card issuer, such as a one-time code or approval in the banking app.
+- **Strong customer authentication (SCA):** The PSD2 requirement to verify two of three factors: something you know, have or are.
+- **Liability shift:** After 3DS authentication, fraud liability usually moves from the merchant to the issuer.
+- **Conversion rate:** The share of shoppers who start checkout and finish the purchase.
+- **SCA exemption:** A case, such as a low-risk payment, where the rules allow skipping the extra step.
+- **Approval rate:** The share of payment attempts that are approved.
+
+### Key points
+
+1. An extra check done by the card issuer, such as a code or app approval | The rule is PSD2 strong customer authentication (SCA) | SCA needs two of three factors: know, have, are
+2. No chip or physical card to check | Card details can be stolen and reused anywhere | A second reason of your own, such as fraudsters testing stolen details online
+3. Conversion rate and abandonment at the 3DS step | Fraud rate | Chargeback rate | Decide on margin lost versus fraud avoided, then test exemptions
+4. Split the gap by card type, issuer, country, device and 3DS use | Separate issuer declines, 3DS failures and your own fraud-rule blocks | Check data quality such as postcode and security code mismatches | Test one fix at a time and watch approval and fraud rates together
