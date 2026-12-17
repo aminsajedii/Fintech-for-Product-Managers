@@ -77,3 +77,21 @@
 2. No chip or physical card to check | Card details can be stolen and reused anywhere | A second reason of your own, such as fraudsters testing stolen details online
 3. Conversion rate and abandonment at the 3DS step | Fraud rate | Chargeback rate | Decide on margin lost versus fraud avoided, then test exemptions
 4. Split the gap by card type, issuer, country, device and 3DS use | Separate issuer declines, 3DS failures and your own fraud-rule blocks | Check data quality such as postcode and security code mismatches | Test one fix at a time and watch approval and fraud rates together
+
+## Day 5
+
+### Glossary
+
+- **Scheme fee:** A fee the card scheme charges acquirers and issuers. It is separate from interchange.
+- **Interchange Fee Regulation:** The EU rules (Regulation (EU) 2015/751) that cap consumer card interchange.
+- **Card mix:** The split of card spend by card type, such as debit, credit, premium or business.
+- **Commercial card:** A business card, not capped in the same way as consumer cards.
+- **Cashback:** Money returned to the cardholder as a share of their spend.
+- **Cost of funds:** What it costs the card provider to finance the balances customers have not yet repaid.
+
+### Key points
+
+1. Consumer debit capped at 0.2% | Consumer credit capped at 0.3% | The acquirer pays interchange to the issuer | Check the current UK version
+2. The issuer receives interchange | The merchant pays it indirectly | It is part of the MDR the acquirer charges
+3. 1.5% cashback against 0.3% credit interchange loses £12 per £1,000 | No mix of capped consumer cards breaks even on interchange alone | Model spend mix, credit and fraud losses and cost of funding | Find other revenue or higher-interchange spend
+4. Compare revenue per card by mix | Subtract rewards, credit losses and fraud | Weigh churn, lifetime value and lost free transfers | Do not optimise for interchange alone, since it ignores customer value and risk
