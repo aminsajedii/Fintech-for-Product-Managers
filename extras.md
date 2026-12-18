@@ -95,3 +95,23 @@
 2. The issuer receives interchange | The merchant pays it indirectly | It is part of the MDR the acquirer charges
 3. 1.5% cashback against 0.3% credit interchange loses £12 per £1,000 | No mix of capped consumer cards breaks even on interchange alone | Model spend mix, credit and fraud losses and cost of funding | Find other revenue or higher-interchange spend
 4. Compare revenue per card by mix | Subtract rewards, credit losses and fraud | Weigh churn, lifetime value and lost free transfers | Do not optimise for interchange alone, since it ignores customer value and risk
+
+## Day 6
+
+### Glossary
+
+- **Bacs:** The UK bulk payment system for Direct Debits and Direct Credits, run in batches rather than in real time.
+- **Direct Debit:** A payment the payee collects from the payer's account on a schedule the payer has authorised.
+- **Direct Credit:** A bulk payment pushed into an account, such as a salary.
+- **Direct Debit mandate:** The payer's authorisation for the payee to collect payments. The payer can cancel it at their bank.
+- **Direct Debit Guarantee:** The promise of a full refund from the bank if a collection is wrong or unauthorised.
+- **Failed collection:** A Direct Debit that does not pay, for example because of insufficient funds or a closed account.
+- **Re-presentation:** Submitting a failed collection again.
+- **Reason code:** The code that says why a collection failed or was rejected.
+
+### Key points
+
+1. Bacs is the UK bulk payment system for Direct Debits and Direct Credits | A standard Direct Debit takes three working days | Submitted day 1, processed day 2, reaches the payee day 3
+2. Protects the payer against a wrong or unauthorised collection | Full refund from the bank | Even if the payee has already been paid
+3. Show the collection date and status (submitted, paid, failed) | Send reminders before the collection | Build a retry and recovery flow | Track success rate, time to cash, failure rate, retry recovery and churn after a failure
+4. Split failures by reason code, date, bank and customer segment | Check collection dates against paydays and mandate details | Fix one cause at a time, such as moving the date or adding a pre-collection notice | Track failure rate and complaints together to avoid customer harm
