@@ -115,3 +115,22 @@
 2. Protects the payer against a wrong or unauthorised collection | Full refund from the bank | Even if the payee has already been paid
 3. Show the collection date and status (submitted, paid, failed) | Send reminders before the collection | Build a retry and recovery flow | Track success rate, time to cash, failure rate, retry recovery and churn after a failure
 4. Split failures by reason code, date, bank and customer segment | Check collection dates against paydays and mandate details | Fix one cause at a time, such as moving the date or adding a pre-collection notice | Track failure rate and complaints together to avoid customer harm
+
+## Day 7
+
+### Glossary
+
+- **Decline:** The issuer refuses an authorisation request and returns a decline code.
+- **Hard decline:** A final refusal, such as a closed account or a stolen card. Retrying cannot succeed.
+- **Soft decline:** A temporary refusal, such as insufficient funds today or a brief issuer outage. A later retry can succeed.
+- **Decline code:** The code the issuer returns to explain, in broad terms, why a payment was refused.
+- **Retry logic:** The rules for when and how often to retry soft declines, within the card schemes' limits.
+- **Involuntary churn:** Customers lost because a payment failed, not because they chose to leave.
+- **Recovery rate:** The share of failed payments that succeed on a later attempt.
+
+### Key points
+
+1. A hard decline is final, such as a closed account or stolen card | A soft decline is temporary, such as insufficient funds or an issuer outage | Gives one example of each
+2. A retry cannot succeed, so it wastes time and cost | Repeated attempts can hurt the merchant's standing with networks and issuers | It is a poor customer experience
+3. Retry only soft declines, spaced out and capped | Show a clear message with a direct link to update the card | Send a reminder before the next attempt | Track failure rate by decline type, recovery rate, involuntary churn, support contacts and duplicate charges
+4. Set retries and gaps from data on recovery against cost and churn | Stop when recovery falls below the value of a retry, or on a hard decline | Then ask the customer to update the card or choose another method | Keep messages clear
