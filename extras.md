@@ -134,3 +134,23 @@
 2. A retry cannot succeed, so it wastes time and cost | Repeated attempts can hurt the merchant's standing with networks and issuers | It is a poor customer experience
 3. Retry only soft declines, spaced out and capped | Show a clear message with a direct link to update the card | Send a reminder before the next attempt | Track failure rate by decline type, recovery rate, involuntary churn, support contacts and duplicate charges
 4. Set retries and gaps from data on recovery against cost and churn | Stop when recovery falls below the value of a retry, or on a hard decline | Then ask the customer to update the card or choose another method | Keep messages clear
+
+## Day 8
+
+### Glossary
+
+- **E-money:** A stored balance issued by a firm that the customer can spend or send.
+- **Electronic money institution (EMI):** A firm authorised by the FCA to issue e-money and hold customer money in safeguarded accounts. It cannot lend that money.
+- **Payment institution (PI):** A firm authorised to provide payment services, such as sending money, but not to issue e-money.
+- **Bank licence:** Authorisation to take deposits and lend.
+- **Safeguarding:** Holding customer money in separate accounts from the firm's own money.
+- **FSCS:** The Financial Services Compensation Scheme, which covers deposits at banks up to a set limit per person.
+- **Net interest margin:** The gap between what a lender earns on loans and what it pays on deposits.
+- **Banking-as-a-service (BaaS):** A bank offers its licensed services, such as holding deposits, to other companies to build products on.
+
+### Key points
+
+1. An EMI issues e-money and safeguards funds but cannot take deposits or lend them | A bank can take deposits and lend | Bank deposits are covered by FSCS up to the limit
+2. Lending a customer's balance is a banking activity | An EMI is not authorised to do it | Doing so would breach the e-money rules
+3. Check which licence covers the feature and whether it is a deposit or e-money | Options are a bank licence, a bank partner holding the deposit, or dropping the feature | Weigh time to licence, capital, regulatory risk and the partner's revenue share
+4. Compare the revenue from lending, after credit losses and funding cost, with the cost of a bank licence | Include capital, governance and time | Weigh the control and margin lost with a partner | Test with the customer base and loss rates first
