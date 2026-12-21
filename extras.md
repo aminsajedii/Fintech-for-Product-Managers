@@ -172,3 +172,86 @@
 2. First thing the partner stays accountable for, such as onboarding and identity checks | A second, such as anti-money-laundering monitoring, safeguarding, complaints or outsourcing oversight
 3. Treat the partner's control as a regulatory requirement | Find what the four days contain and whether checks can run in parallel or a low-risk fast path is possible | Track sign-up completion, time to open and step drop-off | Track approval rate, fraud rate and waiting-related support tickets
 4. Compare licence time, capital and compliance cost with partner speed, cost and lost control | Include margin share, API limits and the risk of the programme being paused | Check whether it is a deposit product | Test demand with a small launch first
+
+## Day 10
+
+### Glossary
+
+- **FSCS limit:** The most the scheme pays per person, per authorised firm, currently £120,000 for bank deposits. Check fscs.org.uk.
+- **Eligible deposit:** A deposit with an authorised bank, building society or credit union that the FSCS covers.
+- **Safeguarded funds:** Customer money an EMI or PI keeps separate, insured or guaranteed so it can be returned if the firm fails. It is not FSCS cover.
+
+### Key points
+
+1. Eligible deposits at an authorised bank, building society or credit union | Pays if the firm fails | Limit applies per person, per authorised firm
+2. Safeguarding: separate accounts, insurance or a guarantee | So money can be returned if the firm fails | This is not FSCS cover
+3. Remove or reword the badge to state the exact protection | Test that real users understand it | Get legal sign-off | Track complaints and support contacts
+4. Bank deposits are FSCS-covered up to the limit | EMI balances are e-money protected by safeguarding, not deposits | Clear labels at sign-up and in the app | Consider a partner-bank savings product or balance caps
+
+## Day 11
+
+### Glossary
+
+- **Revenue per active customer:** The monthly income from one active customer.
+- **Variable cost:** A cost that rises with each customer or transaction.
+- **Fixed cost:** A cost that does not change with customer numbers.
+- **Contribution margin:** Revenue per customer minus variable cost per customer.
+- **Break-even:** The number of active customers whose contribution margin covers fixed costs.
+- **KYC:** Know your customer: the identity checks done on a customer.
+
+### Key points
+
+1. Fixed costs do not change with customer count, variable costs do | An example of a fixed cost, such as engineering salaries | An example of a variable cost, such as KYC checks or card production
+2. Fixed costs divided by contribution margin per active customer | Contribution margin is revenue minus variable cost per customer
+3. Split inactive accounts by segment, source and cost to keep open | Check active customers' contribution margin and reactivation rate | Test a reactivation prompt or pricing change on one segment | Track cost per active customer
+4. Start with variable costs that grow with volume and will not hurt the product | Review fixed commitments at renewal | Sequence by size and reversibility | Check unit economics by cohort
+
+## Day 12
+
+### Glossary
+
+- **Own funds:** A firm's own money, such as share capital and retained profit, that absorbs losses.
+- **Initial capital:** The minimum capital needed to get authorised.
+- **Risk-weighted assets:** A bank's assets adjusted for how risky they are, used to set capital needs.
+- **Total capital ratio:** A bank's capital as a share of its risk-weighted assets.
+- **Return on equity:** Profit as a share of the owners' money in the business.
+
+### Key points
+
+1. The firm's own money | It absorbs losses | It protects customers and creditors and keeps the firm solvent
+2. Banks lend and so carry credit risk | They hold capital against risk-weighted assets | An EMI mainly holds safeguarded money and needs less
+3. Ask first whether the licence allows lending at all | An EMI cannot lend customer balances | Options: bank licence, lending or bank partner, or no lending
+4. Capital lowers return on equity as it rises | It is worth it when it protects the licence or enables a product | Or covers a risk that could cause serious loss
+
+## Day 13
+
+### Glossary
+
+- **Liquidity:** The ability to pay out cash when customers ask.
+- **Maturity mismatch:** Deposits can be withdrawn on demand while loans run for years.
+- **Deposit concentration:** A large share of deposits coming from a few customers or one group.
+- **Liquidity buffer:** Liquid assets held to meet withdrawals.
+- **Liquidity coverage ratio (LCR):** The rule that banks hold enough high-quality liquid assets for a stressed 30-day outflow.
+
+### Key points
+
+1. The ability to pay out cash on request | Liquid assets: cash, central bank balances and government bonds that sell quickly
+2. A large share of deposits from a few customers or one group | A shock to that group can drain funds fast
+3. Check how stable and rate-sensitive the new deposits are | Size the liquidity buffer needed | Weigh the rate cost against margin | Test on a cohort and track balances after the promotion
+4. Work with treasury on the liquidity position | Pause new commitments that use cash | Give customers clear, accurate information | Track daily outflows and prepare facts for the board
+
+## Day 14
+
+### Glossary
+
+- **Permission:** An activity a firm's licence allows it to carry out.
+- **Partner model:** Offering a feature through a licensed partner instead of your own licence.
+- **Spread:** The gap between what money earns when invested and what savers are paid.
+- **Phased launch:** Releasing features in stages as each becomes ready and approved.
+
+### Key points
+
+1. An EMI can support a spend-only wallet | Savings deposits need a bank licence, your own or a partner's
+2. Gives licence cover, faster launch and lower capital needs | Costs margin share and control | Creates dependence on the partner's timeline
+3. Launch the wallet on time and savings once approval is in place | Ask the partner for milestones and confirm the approvals needed | Test an interim option such as a waitlist | Track waitlist size and conversion
+4. Partner model for speed, with a plan to revisit | Move to your own bank licence if deposits justify the capital and time | Or if partner terms make the margin too thin

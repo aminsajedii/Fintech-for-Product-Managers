@@ -24,6 +24,7 @@ SOURCE = Path(os.environ.get("LESSONS_FILE") or Path.home() / "OpenBot/Agents/ag
 EXTRAS = ROOT / "extras.md"
 ROADMAP = ROOT / "roadmap.md"
 ABOUT = ROOT / "about.md"
+PREPARED = ROOT / "prepared.md"
 SRC = ROOT / "src"
 SITE = ROOT / "site"
 CONFIG = ROOT / "site.json"
@@ -46,7 +47,23 @@ def to_html(block):
         while stack and stack[-1][0] > indent:
             out.append(f"</li></{stack.pop()[1]}>")
 
+    rows = []
+
+    def table():
+        if not rows:
+            return
+        cells = [[inline(c) for c in r.strip().strip("|").split("|")] for r in rows if not re.fullmatch(r"[|\s:-]+", r.strip())]
+        head = "".join(f"<th>{c}</th>" for c in cells[0])
+        body = "".join("<tr>" + "".join(f"<td>{c}</td>" for c in r) + "</tr>" for r in cells[1:])
+        out.append(f'<div class="table"><table><thead><tr>{head}</tr></thead><tbody>{body}</tbody></table></div>')
+        rows.clear()
+
     for line in block.splitlines():
+        if line.strip().startswith("|"):
+            close()
+            rows.append(line)
+            continue
+        table()
         if not line.strip() or line.strip() == "---":
             continue
         item = re.match(r"^(\s*)([-*]|\d+\.)\s+(.*)$", line)
@@ -63,6 +80,7 @@ def to_html(block):
             out.append(f"<{tag}><li>")
         out.append(inline(item[3]))
     close()
+    table()
     return "".join(out)
 
 
@@ -443,7 +461,12 @@ def build_site(cfg, days, weeks):
 def main():
     if not SOURCE.exists():
         fail(f"lessons file not found: {SOURCE}")
-    days = parse(SOURCE.read_text(encoding="utf-8"), parse_extras(EXTRAS.read_text(encoding="utf-8")))
+    extras = parse_extras(EXTRAS.read_text(encoding="utf-8"))
+    days = parse(SOURCE.read_text(encoding="utf-8"), extras)
+    if PREPARED.exists():
+        have = {d["day"] for d in days}
+        days += [d for d in parse(PREPARED.read_text(encoding="utf-8"), extras) if d["day"] not in have]
+        days.sort(key=lambda d: d["day"])
     weeks = parse_roadmap(ROADMAP.read_text(encoding="utf-8"))
     build_site(load_config(), days, weeks)
     print(f"Built site/: {len(days)} lesson page(s), {sum(len(d['qa']) for d in days)} question(s)")
