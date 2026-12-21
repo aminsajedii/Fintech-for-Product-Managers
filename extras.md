@@ -154,3 +154,21 @@
 2. Lending a customer's balance is a banking activity | An EMI is not authorised to do it | Doing so would breach the e-money rules
 3. Check which licence covers the feature and whether it is a deposit or e-money | Options are a bank licence, a bank partner holding the deposit, or dropping the feature | Weigh time to licence, capital, regulatory risk and the partner's revenue share
 4. Compare the revenue from lending, after credit losses and funding cost, with the cost of a bank licence | Include capital, governance and time | Weigh the control and margin lost with a partner | Test with the customer base and loss rates first
+
+## Day 9
+
+### Glossary
+
+- **BaaS partner:** The licensed bank or EMI that holds the licence and customer money in a banking-as-a-service arrangement.
+- **Revenue share:** The contractual split of income, such as interchange, between the partner and the fintech.
+- **Platform fee:** A fee paid for using the partner's banking platform.
+- **Conduct risk:** The risk that a firm's behaviour harms customers, for example through unclear marketing or poor complaint handling.
+- **Onboarding:** The sign-up journey, including identity and anti-money-laundering checks, before an account opens.
+- **Outsourcing oversight:** A regulated firm's duty to monitor the work it lets another company do for it.
+
+### Key points
+
+1. The partner (a licensed bank or EMI) holds the licence and customer money | The fintech owns the customer relationship, app, brand and marketing | The fintech works within the partner's rules
+2. First thing the partner stays accountable for, such as onboarding and identity checks | A second, such as anti-money-laundering monitoring, safeguarding, complaints or outsourcing oversight
+3. Treat the partner's control as a regulatory requirement | Find what the four days contain and whether checks can run in parallel or a low-risk fast path is possible | Track sign-up completion, time to open and step drop-off | Track approval rate, fraud rate and waiting-related support tickets
+4. Compare licence time, capital and compliance cost with partner speed, cost and lost control | Include margin share, API limits and the risk of the programme being paused | Check whether it is a deposit product | Test demand with a small launch first
