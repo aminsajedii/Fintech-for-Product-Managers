@@ -255,3 +255,56 @@
 2. Gives licence cover, faster launch and lower capital needs | Costs margin share and control | Creates dependence on the partner's timeline
 3. Launch the wallet on time and savings once approval is in place | Ask the partner for milestones and confirm the approvals needed | Test an interim option such as a waitlist | Track waitlist size and conversion
 4. Partner model for speed, with a plan to revisit | Move to your own bank licence if deposits justify the capital and time | Or if partner terms make the margin too thin
+
+## Day 15
+
+### Glossary
+
+- **PSD2:** The Revised Payment Services Directive, the EU law that opened bank account access to regulated third parties. The UK kept its own version.
+- **Open Banking:** A customer sharing their bank data or starting a payment through a regulated third party, with their consent.
+- **AISP:** Account information service provider: reads account data such as balances and transactions.
+- **PISP:** Payment initiation service provider: starts a payment from the customer's account.
+- **Consent:** The customer's agreement to a specific access, with clear scope and duration, which they can withdraw.
+- **Re-consent:** Confirming access again after it expires. In the UK this is every 90 days for read-only data, confirmed with the app (the AISP).
+
+### Key points
+
+1. An AISP reads account data, for example balances in a budgeting app | A PISP starts a payment from the account, for example a checkout bill payment
+2. Explicit consent to the access | Including what data is shared and for how long | The customer can see and withdraw it
+3. Remind users before the 90-day point | Add a plain-language screen explaining why the link stops and how to renew | Track re-consent rate, active users lost after expiry and support contacts | Test reminder timing on one segment first
+4. Launch the consent flows the partner's API supports today | Keep the rest behind a feature flag | Show leadership the dependency, date risk and customer impact on one page | Offer a fallback such as manual upload if the API is late
+
+## Day 16
+
+### Glossary
+
+- **Consumer Duty:** An FCA rule requiring firms serving UK retail customers to deliver and evidence good outcomes.
+- **Four outcomes:** Products and services, price and value, consumer understanding, and consumer support.
+- **Price and value:** The firm must show the price is fair for the value the customer receives.
+- **Consumer understanding:** Customers understand key features and costs before they buy or use a product.
+- **FX fee:** A fee charged for converting currency, usually a percentage of the amount.
+- **Outcome data:** Evidence such as complaints, fee-related contacts and feature use, used to judge whether customers are doing well.
+
+### Key points
+
+1. Products and services | Price and value | Consumer understanding | Consumer support (any two are correct)
+2. Disclosure is necessary but not sufficient | The firm must show customers understand the costs | The price must be fair for the value received | Testing with real customers is evidence of understanding
+3. Check whether the campaign set the wrong expectation about fees | Check whether customers understood the 2% before spending, and who complained | Review whether the fee is justified by value or needs lowering | Track complaints and fee-related contacts after the change
+4. Compare the plan's price with the value customers actually use | Test understanding with real users | Track benefit use, complaints and cancellations | Keep the evidence in a document the firm can show the regulator
+
+## Day 17
+
+### Glossary
+
+- **SM&CR:** The Senior Managers and Certification Regime, which makes named senior individuals accountable for their area.
+- **Senior manager:** A named person who holds key responsibilities and can be held personally responsible.
+- **Statement of responsibilities:** A document setting out what each senior manager is accountable for.
+- **Certification:** Annual confirmation that staff who can affect customers or the firm are fit and proper.
+- **Decision rights:** Who has the authority to make or approve a given type of decision.
+
+### Key points
+
+1. Holds key responsibilities and is personally accountable | An example area such as fraud risk, compliance or a business line
+2. Sets out what each senior manager is accountable for | Shows who owns a product decision | Stops decisions falling between roles
+3. The senior manager responsible for fraud risk signs off in writing | Keep the reason, expected loss impact and risk assessment | Keep the approval record | Check the route with compliance
+4. Map each product area to a named senior manager | Write down decision rights for thresholds, pricing and launch | Record sign-offs with reason and expected impact | Review the map when roles change

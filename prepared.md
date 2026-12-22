@@ -181,3 +181,108 @@
 4. Choose the partner model for speed, with a plan to revisit. Change the choice to an own bank licence if projected deposits are large enough that the extra spread justifies the capital and time, or if partner terms make the margin too thin.
 
 ---
+
+## Day 15: Open Banking and PSD2: account access, consent and re-consent
+
+**Date:** 2026-12-22
+**Week:** 3, UK and EU regulation
+
+**Takeaway:** Open Banking lets a customer share their bank data with a regulated third party, but only with the customer's consent, and that consent expires, so the product must plan for re-consent from day one.
+
+### Lesson summary
+
+- **PSD2 (Revised Payment Services Directive):** the EU law that opened bank account access to regulated third parties. The UK kept its version after Brexit, so UK firms still rely on it (check the current UK position with the FCA).
+- **Third-party roles:** an AISP (account information service provider) reads account data, such as balances and transactions. A PISP (payment initiation service provider) starts a payment from the customer's account.
+- **Consent:** the customer must agree to each access, and the scope (what data, for how long) must be clear. The firm must show the customer what it can see and let them withdraw consent.
+- **Re-consent:** in the UK, the customer must confirm account access again after 90 days for read-only data (check the current rule). Missing this step cuts off the feature without any error from the customer's side.
+- **Product point:** design the re-consent flow before launch. Track how many users are cut off each quarter, and do not treat it as a technical bug.
+
+**Example (illustrative):** A budgeting app has 80,000 users who linked their bank accounts. If 25% do not re-confirm access at the 90-day point, that is 20,000 users whose data stops flowing. Of those, 30% (6,000 users) never come back to the feature. The loss is not a technical fault; it is a product design gap that a clear reminder flow could reduce.
+
+**Real-world reference:** Open Banking Limited (openbanking.org.uk) runs the UK Open Banking standards. Check its current guidance on consent and access before quoting rules.
+
+### Questions
+
+1. What is the difference between an AISP and a PISP? Give one example of each.
+2. What does the customer need to agree to before a third party reads their account data?
+3. Applied case: Your budgeting app sees a 20% drop in active users each quarter after the 90-day point. Support says customers did not understand why the data stopped. What do you change, and which metrics do you track?
+4. Interview question: A bank partner says its Open Banking API will be slower to update consent screens than your roadmap assumes. How do you decide what to launch first, and how do you communicate the risk to leadership?
+
+### Model answers
+
+1. An AISP reads account data, for example to show balances and spending in a budgeting app. A PISP starts a payment from the customer's account, for example a bill payment from a checkout.
+2. Explicit consent to the access, including what data is shared and for how long. The customer must be able to see and withdraw it.
+3. Add a reminder before the 90-day point, and a plain-language screen explaining why the link stops and how to renew it. Track re-consent rate at the 90-day point, the active users lost after expiry, and support contacts about the topic. Test the reminder timing on one segment first.
+4. Launch the consent flows that the partner's API supports today, and keep the rest behind a feature flag. Show leadership the dependency, the date risk and the customer impact in one page, with a fallback option (for example, a manual upload) if the API is late.
+
+---
+
+## Day 16: Consumer Duty: judging a product by customer outcomes
+
+**Date:** 2026-12-22
+**Week:** 3, UK and EU regulation
+
+**Takeaway:** The FCA's Consumer Duty asks firms to show that their products deliver good outcomes for retail customers, so a product is judged on the value and clarity customers actually get, not only on whether the fee is disclosed.
+
+### Lesson summary
+
+- **Consumer Duty:** an FCA rule for firms that serve retail customers in the UK. It sets a higher standard of care and asks firms to evidence good outcomes.
+- **Four outcomes:** products and services, price and value, consumer understanding, and consumer support. A product has to meet all four, not just one.
+- **Price and value:** the firm must show that the price is fair compared with the value the customer gets. A high fee needs a clear reason.
+- **Consumer understanding:** customers must understand the key features and costs before they buy or use the product. Testing this with real users is part of the evidence.
+- **Product point:** treat outcome data as a product metric. Track complaints, fee-related support contacts and whether customers use the feature they bought.
+
+**Example (illustrative):** A travel card charges a 2% foreign exchange (FX) fee. A customer who spends £2,000 abroad in a month pays £40 in fees. A competing card charges 0.5%, so the same spend costs £10. The difference is £30 a month per customer. If 5,000 customers spend that amount, the gap is £150,000 a month in fee revenue at risk. Consumer Duty asks whether the firm can justify the higher fee with a clear benefit, and whether customers understand it before they travel.
+
+**Real-world reference:** The FCA publishes the Consumer Duty rules and guidance on its website (fca.org.uk). Check the current text and the firm-level expectations before quoting any detail.
+
+### Questions
+
+1. What are the four Consumer Duty outcomes? Name two.
+2. Why is it not enough to disclose a fee clearly in the terms and conditions?
+3. Applied case: Your travel card has a 2% FX fee. Complaints about it rose after a marketing campaign. What do you check first, and what would you change?
+4. Interview question: How would you show a regulator that a premium plan gives good value to customers, and what evidence would you need?
+
+### Model answers
+
+1. Products and services, price and value, consumer understanding, consumer support. Any two are correct.
+2. Disclosure is necessary but not sufficient. The firm must show customers understand the costs and that the price is fair for the value received. Testing with real customers is evidence of understanding.
+3. Check whether the campaign set the wrong expectation about fees, whether customers understood the 2% charge before spending, and which customers complained. Then review whether the fee is justified by the value (for example, insurance or lounge access) or whether a lower fee is needed. Track complaints and fee-related support contacts after the change.
+4. Compare the plan's price with the value customers use, such as the benefits they claim. Test understanding with real users. Track whether customers use the benefits they pay for, and what happens to complaints and cancellations. Keep the evidence in a document the firm can show the regulator.
+
+---
+
+## Day 17: SM&CR: who is personally accountable for a product decision
+
+**Date:** 2026-12-22
+**Week:** 3, UK and EU regulation
+
+**Takeaway:** The Senior Managers and Certification Regime (SM&CR) makes named individuals personally accountable for their area, so a product decision needs a clear owner and a written record, not just a team sign-off.
+
+### Lesson summary
+
+- **SM&CR (Senior Managers and Certification Regime):** the FCA framework that names senior individuals and requires them to be accountable for their area of responsibility.
+- **Senior managers:** named people who hold key responsibilities, such as risk, compliance or the business area. They must act with reasonable steps and can be held personally responsible.
+- **Statements of responsibility:** each senior manager has a document that sets out what they are accountable for. A product decision must map to one of these.
+- **Certification:** other staff who can affect customers or the firm must be certified as fit and proper each year. This includes some product roles (check the current scope for your firm type).
+- **Product point:** every major decision (for example, a change to a fraud threshold) needs a named owner, a documented reason and sign-off. Vague ownership is a regulatory risk.
+
+**Example (illustrative):** A product manager proposes to raise a fraud-check threshold from £500 to £1,000 to reduce friction. The senior manager responsible for fraud risk must approve the change in writing. If the change increases monthly fraud losses from £40,000 to £70,000 (illustrative), the approval and the reasoning must be on record. If the loss goes up and there is no record of who agreed, the firm and the individual face the question of accountability.
+
+**Real-world reference:** The FCA publishes SM&CR guidance and the rules on its website (fca.org.uk). Check the current scope for an EMI or bank, since the rules differ by firm type.
+
+### Questions
+
+1. What is the role of a senior manager under SM&CR? Give one example of a senior manager's area.
+2. What is a statement of responsibilities, and why does it matter for a product decision?
+3. Applied case: Your team wants to raise a fraud threshold that will increase losses. Who must sign off, and what record do you keep?
+4. Interview question: How would you set up ownership for a new product area so that each major decision has a clear accountable person under SM&CR?
+
+### Model answers
+
+1. A senior manager holds key responsibilities and is personally accountable for them. An example area is fraud risk, compliance or a business line.
+2. A statement of responsibilities is a document that sets out what each senior manager is accountable for. It shows which person owns a product decision, so decisions cannot fall between roles.
+3. The senior manager responsible for fraud risk signs off in writing. Keep the reason for the change, the expected loss impact, the risk assessment and the approval record. Check the approval route with the firm's compliance team.
+4. Map each product area to a named senior manager in the statement of responsibilities. Write down the decision rights for major choices, such as thresholds, pricing and launch. Record sign-offs with the reason and expected impact, and review the map when roles change.
+
+---
