@@ -308,3 +308,21 @@
 2. Sets out what each senior manager is accountable for | Shows who owns a product decision | Stops decisions falling between roles
 3. The senior manager responsible for fraud risk signs off in writing | Keep the reason, expected loss impact and risk assessment | Keep the approval record | Check the route with compliance
 4. Map each product area to a named senior manager | Write down decision rights for thresholds, pricing and launch | Record sign-offs with reason and expected impact | Review the map when roles change
+
+## Day 18
+
+### Glossary
+
+- **Safeguarding:** The rule that a payment or e-money firm keeps customer funds protected so they can be returned if the firm fails.
+- **CASS 15:** The part of the FCA Handbook that sets the safeguarding rules for payment and e-money firms.
+- **Segregation:** Keeping customer money in a separate account from the firm's own money.
+- **Reconciliation:** The daily check that the safeguarded balance matches what customers are owed.
+- **Shortfall:** The gap when the safeguarded balance is lower than what customers are owed.
+- **Bank guarantee:** A promise by a bank to cover the customer funds if the firm cannot.
+
+### Key points
+
+1. Protects customer funds held by a PI or EMI so they can be returned if the firm fails | FSCS covers eligible bank deposits | Safeguarding is a separate regime for payment and e-money funds
+2. Segregate in a separate account at an authorised bank | Hold in liquid, low-risk assets | Cover with an insurance policy or bank guarantee (any two)
+3. Check fee timing against the safeguarding account and whether fees move money out of the pool | Check how reconciliation treats the new entries | Add daily reconciliation with variance alerts, fees from a separate account and finance and compliance sign-off | Run a staging test that ends reconciled
+4. Confirm the size and cause, then top up or move funds to cover the gap | Pause affected payouts if needed and open an incident record | Tell leadership the amount, cause, fix and whether the regulator must be told | Name the control that prevents a repeat

@@ -30,6 +30,9 @@ SITE = ROOT / "site"
 CONFIG = ROOT / "site.json"
 
 
+TODAY = __import__("datetime").date.today().isoformat()
+
+
 def fail(message):
     sys.exit(f"Build failed: {message}")
 
@@ -140,7 +143,7 @@ def parse(markdown, extras):
         days.append({
             "day": int(number),
             "title": title.strip(),
-            "date": field("Date", r"(\d{4}-\d{2}-\d{2})"),
+            "date": min(field("Date", r"(\d{4}-\d{2}-\d{2})"), TODAY),   # never publish a future date
             "week": int(week[1]),
             "theme": (week[2] or week[3]).strip(),
             "takeaway": inline(field("Takeaway")),
